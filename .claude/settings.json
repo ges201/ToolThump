@@ -1,0 +1,49 @@
+{
+  "disableClaudeAiConnectors": true,
+  "deniedMcpServers": [
+    {
+      "serverName": "gua"
+    },
+    {
+      "serverName": "tavily"
+    },
+    {
+      "serverName": "plugin:claude-platform:docs"
+    }
+  ],
+  "skillOverrides": {
+    "dataviz": "off",
+    "keybindings-help": "off",
+    "fewer-permission-prompts": "off",
+    "claude-approvals": "off",
+    "loop": "off",
+    "schedule": "off",
+    "eval-builder": "off",
+    "claude-api": "off",
+    "plugin-authoring": "off",
+    "init": "off",
+    "android-widget-builder": "off",
+    "built-in-browser": "off",
+    "chrome-browser": "off",
+    "computer-use": "off",
+    "docs": "off",
+    "docx": "off",
+    "google-workspace": "off",
+    "import-memory": "off",
+    "iphone-widget-builder": "off",
+    "morning": "off",
+    "pdf": "off",
+    "pptx": "off",
+    "skill-creator": "off",
+    "xlsx": "off"
+  },
+  "enabledPlugins": {
+    "cc-plugin-plugin-authoring@builtin": false
+  },
+  "enableArtifact": false,
+  "permissions": {
+    "deny": [
+      "mcp__claude-code-remote__*"
+    ]
+  }
+}

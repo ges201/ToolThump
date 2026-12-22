@@ -66,5 +66,10 @@ test-videos/
 .DS_Store
 ehthumbs.db
 
+# Claude Code: machine-specific files
+.claude/settings.local.json
+.claude/scheduled_tasks.lock
+.claude/worktrees/
+
 # Local working docs (never commit)
 *.md
